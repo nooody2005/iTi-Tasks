@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p ,#input1,#input2,#btn,#result{
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <label>enter the array :</label>
+    <br>
+    <input type="text" id="input1" name="" placeholder="enter the array  ">
+
+    <br> <br> <br>
+
+    <label>enter the index of number you want to delete : </label>
+    <br>
+    <input type="text" id="input2" name="" placeholder="enter the index of number you want to dalete ">
+    <br> <br>
+    <button onclick="accept_array()" id="btn">result</button>
+    <br>
+    <label id="result"></label>
+    <script>
+       /*5-	Make a function that accepts array and character then remove this
+character from the array. (bonus)*/
+
+var input1;
+var newArr;
+function accept_array()
+{
+    input1=document.getElementById("input1").value
+    newArr=input1.split(" ");
+    var index_deleted = document.getElementById("input2").value;
+    newArr.splice(index_deleted,1);
+
+    document.getElementById("result").innerHTML = newArr;
+       
+}
+
+
+    </script>
+    
+
+    
+
+
+
+</body>
+</html>

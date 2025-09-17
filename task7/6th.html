@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p ,#input1,#input2,#btn,#result{
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+   
+
+<label>enter the array :</label>
+    <br>
+    <input type="text" id="input1" name="" placeholder="enter the array  ">
+
+    <br> <br> <br>
+
+    <label>enter the number you want to know it times </label>
+    <br>
+    <input type="text" id="input2" name="" placeholder="enter the number you want to know it times ">
+    <br> <br>
+    <button onclick="accept_array()" id="btn">result</button>
+    <br>
+    <label id="result"> times :</label>
+    <script>
+ /*6-	Make a function that accepts array and number and return how many
+times this number is found in the array. (bonus)*/
+
+var input1;
+var newArr;
+function accept_array()
+{
+    input1=document.getElementById("input1").value
+    newArr=input1.split(" ");
+    var repeated_num = document.getElementById("input2").value;
+    var num=0;
+    for (var i=0;i<newArr.length;i++)
+{
+    if (repeated_num==newArr[i])
+    num++;
+}
+
+    document.getElementById("result").innerHTML = num;
+       
+}
+
+
+</script>
+    
+
+    
+
+
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <h1 id="text1">this is your image</h1>
+    <img src="" alt="" id="img-id">
+
+
+    <script>
+        /*2-	write script that ask user to enter image name and font color then
+display the result as follow on screen (any text will take the color as
+text color and image border color take that color as well)
+Note: make sure that user enter correct image name.
+If he/she chooses entered invalid image name prompt user again to enter valid image name.
+*/
+
+        var imgName;
+        function image() 
+        {
+            do {
+                imgName = prompt("Enter the image name:");
+                //newimg= imgName.split();
+
+                var dotIndex = imgName.lastIndexOf(".");
+                
+                if (dotIndex === -1 || dotIndex === imgName.length - 1) {
+                    alert("Invalid image name! Please enter again.");
+                    continue;
+                }
+
+                var lastStr = imgName.slice(dotIndex + 1);
+
+                if (lastStr.toLocaleLowerCase() === "jpg" || lastStr.toLocaleLowerCase() === "png") {
+                    break;
+                }
+                 else
+                {
+                    alert("Invalid image name! Please enter again.");
+                    continue;
+                }
+            } while (true);
+        }
+        image();
+
+        var fontColor = prompt("Enter the font color:");
+
+        document.getElementById("text1").style.color = fontColor;
+        document.getElementById("img-id").src = imgName;
+        document.getElementById("img-id").style.border = "5px solid " + fontColor;
+    </script>
+
+
+
+</body>
+</html>

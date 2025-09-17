@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <script>
+        /*4-	Make a function that accepts array and number and return how many
+            times this number is found in the array. (bonus)*/
+
+        
+        function find(len, num) 
+        {
+            var arr1 = [];
+            var sum = 0;
+
+            for (var i = 0; i < len; i++) 
+            {
+                var value = prompt("Enter number " + (i + 1) + " of the array:");
+                arr1[i]=parseInt(value);
+            }
+
+            for (var i = 0; i < arr1.length; i++) 
+            {
+                if (arr1[i] == num) 
+                {
+                    sum++;
+                }
+            }
+
+            return sum;
+        }
+
+        var len = prompt("Enter the length of the array:");
+        var num = prompt("Enter the number to search for:");
+
+        var result = find(parseInt(len), parseInt(num));
+
+        document.write("Times this number is found in the array: " + result);
+
+
+
+
+
+    </script>
+</body>
+</html>

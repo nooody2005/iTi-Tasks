@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <table id="table" border="1" style="width:300px; margin: 250px; text-align:center;"></table>
+    
+
+    <script>
+        var table = document.getElementById("table");
+        var student_info = 
+        [
+        ["nada", 2005, 20],
+        ["salma", 2009, 16],
+        ["Mohamed", 2010, 15],
+    ];
+
+    var content="";
+
+    
+        for (var i=0;i<student_info.length;i++)
+        {
+            content += "<tr>";
+            for (var j=0;j<student_info[i].length;j++)
+            {
+                content += "<td>" + student_info[i][j] + "</td>";
+            }
+            content += "</tr>";
+        }
+   
+        table.innerHTML = content;
+    </script>
+    
+
+    
+
+
+
+</body>
+</html>

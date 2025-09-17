@@ -1,0 +1,266 @@
+
+.start
+{
+    background: scroll;
+    background-color: #ffe4e4;
+    background-size: auto;
+}
+.top-box{
+    height: 80px;
+    background-color: #c1a6a6;
+}
+#logo {
+    margin-left: 20px;
+    width: 25px;
+    margin-top: px;
+    float: left;
+}
+
+#shop-title {
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: left;
+    padding-left: 60px;
+}
+
+nav {
+    float: right;
+    margin-top: px;
+    margin-right: 50px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+#search-icon,
+#search {
+    width: 16px;
+    vertical-align: middle;
+}
+
+#dish-image {
+    width: 450px;
+    float: right;
+    margin-top: 150px;
+    margin-right: 0px;
+   
+}
+
+.heading-text {
+    margin-top: 120px;
+    margin-left: 100px;
+    text-align: left;
+}
+
+.heading-text h1 {
+    margin: 0;
+    font-size: 48px;
+}
+
+#intro-paragraph {
+    font-size: 16px;
+    text-align: left;
+    max-width: 450px;
+    margin-left: 100px;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 14px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    margin-left: 100px;
+    margin-top: 15px;
+}
+
+.shop-btn {
+    background-color: #f26b3b;
+}
+
+.contact-btn {
+    background-color: #000;
+    margin-left: 10px;
+}
+.fruits-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.fruit-box {
+    background-color: #fff;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border: 1px solid #070707;
+    border-radius: 8px;
+}
+
+.fruit-box img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.fruit-box h4 {
+    margin: 0;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #f26b3b;
+    margin-bottom: 15px;
+}
+
+.fruit-box p {
+    font-size: 14px;
+    color: #0f0f0f;
+    line-height: 1.6;
+}
+
+.read-btn {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    background-color: #f26b3b;
+    color: rgb(0, 0, 0);
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 5px;
+}
+.read-btn:hover
+{
+    color:#ece6e6;
+}
+
+
+
+.fresh-fruits {
+    margin: 50px;
+    
+}
+
+.fresh-fruits-box {
+    border: 1px solid #eee;
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: #fff;
+   
+}
+
+.fresh-fruits-text {
+    font-size: 24px;
+    color: #f26b3b;
+    margin-bottom: 10px;
+}
+
+.fresh-fruits-para {
+    max-width: 600px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.fresh-fruits-img {
+    width: 170px;
+    height: 170px;
+    object-fit: contain;
+    float: right;
+    margin-top: 10px;
+}
+
+.Buy-btn {
+    display: block;
+    width: fit-content;
+    margin: 30px ;
+    background-color: #f26b3b;
+    color: rgb(0, 0, 0);
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 5px;
+}
+.tasty-img
+{
+    margin-left: 50px;
+    margin-right: 100px;
+    width: 92%;
+}
+.client-box 
+{
+    text-align: center;
+}
+
+.client-img 
+{
+    width: 300px;
+}
+.john-box {
+    text-align: center;
+    width: 1000px;
+    margin: auto;
+}
+
+.john-box p {
+    display: inline-block;
+    max-width: 850px;
+    text-align: center;
+}
+
+
+.contact-form {
+    width: 500px;
+    float: left;
+    margin-left: 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    border: none;
+    border-bottom:1px solid #000;
+    outline: none;
+    width: 90%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background: transparent;
+}
+.orange-dish
+{
+    
+    width: 170px;
+    height: 170px;
+    float: right;
+    margin-right: 80px;
+}
+.con-box 
+{
+    display: flex;
+    gap: 150px;
+    padding: 100px;
+    width: 180px;
+    height: 300px;
+    float: left;
+    margin-left: 40px;
+}
+.con-box p{
+    line-height: 1.9;
+}
+
+.con-box h2
+{
+    width: 150px;
+}
+.con-box img
+{
+    width: 30px;
+}

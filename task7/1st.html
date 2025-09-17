@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <script>
+    //1-	Var=”ITI Smart Village Branch” -> “itis MART vILLAGE  bRANCH”
+
+    var vocab = "ITI Smart Village Branch";
+
+    function convert(n) {
+        var newStr = "";
+
+        for (var i = 0; i < n.length; i++) 
+        {
+            if (n[i] >= "a" && n[i] <= "z") 
+            {
+                newStr += n[i].toUpperCase();
+            } 
+            else if (n[i] >= "A" && n[i] <= "Z") 
+            {
+                newStr += n[i].toLowerCase();
+            } 
+            else 
+            {
+
+                newStr += n[i];
+            }
+        }
+
+        return newStr;
+    }
+    document.write(convert(vocab));
+    
+</script>
+
+</body>
+</html>

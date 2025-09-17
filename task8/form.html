@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Completed Form:)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5c5d4;
+      padding: 20px;
+    }
+    form {
+      background-color: #f89fc4;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 8px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      width: auto;
+      background-color: #ee5195;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e45699;
+    }
+  </style>
+</head>
+<body>
+    <p id="errorMsg" style="color: red;"></p>
+    <div id="formContainer"></div>
+  
+    <script>
+      const container = document.getElementById("formContainer");
+      const errorMsg = document.getElementById("errorMsg");
+  
+      const form = document.createElement("form");
+      form.action = "/submit";
+      form.method = "post";
+      form.autocomplete = "on";
+      form.noValidate = true;
+  
+      const h2 = document.createElement("h2");
+      h2.textContent = "Register";
+      form.appendChild(h2);
+  
+      function createInput(labelText, inputProps) {
+        const label = document.createElement("label");
+        label.textContent = labelText;
+  
+        const input = document.createElement("input");
+        for (let prop in inputProps) {
+          input[prop] = inputProps[prop];
+        }
+  
+        form.appendChild(label);
+        form.appendChild(input);
+      }
+  
+      createInput("Username:", { type: "text", id: "username", name: "username", required: true, autofocus: true, placeholder: "Enter your username" });
+      createInput("Email:", { type: "text", id: "email", name: "email", required: true, placeholder: "Enter your Gmail" });
+      createInput("Password:", { type: "password", id: "password", name: "password", required: true, minlength: 6, maxlength: 12, placeholder: "6-12 characters" });
+      createInput("Confirm Password:", { type: "password", id: "confirmPassword", name: "confirmPassword", required: true, minlength: 6, maxlength: 12, placeholder: "Re-enter your password" });
+      createInput("Upload your profile photo:)", { type: "file", id: "file", name: "profile_photo" });
+  
+      function validateUsername(username) {
+        if (!username) {
+          errorMsg.textContent = "Username cannot be empty!";
+          return false;
+        }
+        if (username.includes(" ")) {
+          errorMsg.textContent = "Username cannot contain spaces!";
+          return false;
+        }
+        errorMsg.textContent = "";
+        return true;
+      }
+  
+      function validateEmailGmail(email) {
+        if (!email) {
+          errorMsg.textContent = "Email cannot be empty!";
+          return false;
+        }
+        if (!email.endsWith("@gmail.com")) {
+          errorMsg.textContent = "Email must end with @gmail.com!";
+          return false;
+        }
+        errorMsg.textContent = "";
+        return true;
+      }
+  
+
+      function validatePassword(password) {
+        if (!password) {
+          errorMsg.textContent = "Password cannot be empty!";
+          return false;
+        }
+        if (password.length < 6) {
+          errorMsg.textContent = "Password must be at least 6 characters!";
+          return false;
+        }
+        if (password.length > 12) {
+          errorMsg.textContent = "Password must be at most 12 characters!";
+          return false;
+        }
+        errorMsg.textContent = "";
+        return true;
+      }
+
+      function validateConfirmPassword(password, confirmPassword) {
+        if (password !== confirmPassword) {
+          errorMsg.textContent = "Passwords do not match!";
+          return false;
+        }
+        errorMsg.textContent = "";
+        return true;
+      }
+
+      
+      function validatePngFile(inputId) {
+        const fileInput = document.getElementById(inputId);
+        const file = fileInput.files[0];
+        if (!file) {
+          errorMsg.textContent = "Please select a file!";
+          return false;
+        }
+        const parts = file.name.split(".");
+        const extension = parts[parts.length - 1].toLowerCase();
+        if (extension !== "png") {
+          errorMsg.textContent = "Only PNG files are allowed!";
+          return false;
+        }
+        errorMsg.textContent = "";
+        return true;
+      }
+  
+      form.addEventListener("submit", function(e) {
+        const usernameInput = document.getElementById("username").value;
+        const passwordInput = document.getElementById("password").value;
+        const confirmPasswordInput = document.getElementById("confirmPassword").value;
+        const emailInput = document.getElementById("email").value;
+  
+        if (!validateUsername(usernameInput) || !validatePassword(passwordInput) || !validateConfirmPassword(passwordInput, confirmPasswordInput) || !validateEmailGmail(emailInput) || !validatePngFile("file")) {
+          e.preventDefault();
+        }
+      });
+  
+      const submitBtn = document.createElement("button");
+      submitBtn.type = "submit";
+      submitBtn.textContent = "Submit";
+  
+      const resetBtn = document.createElement("button");
+      resetBtn.type = "reset";
+      resetBtn.textContent = "Reset";
+  
+      form.appendChild(submitBtn);
+      form.appendChild(resetBtn);
+  
+      container.appendChild(form);
+    </script>
+  </body>
+</html>

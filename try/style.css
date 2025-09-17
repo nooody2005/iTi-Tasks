@@ -1,0 +1,334 @@
+body {
+    padding: 20px;
+}
+
+/* 
+
+*{
+    color:red;
+}
+    */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+
+
+        h1 {
+            font-family: "Manufacturing Consent", system-ui;       }
+
+p {
+    color: green;
+}
+
+.myClass {
+    color: blue;
+}
+
+#myId {
+    color: red;
+}
+
+
+/*====================*/
+section div p.classname {
+    color: red;
+}
+/*====================
+
+section~div {
+    color: red;
+}
+
+🔎 معناه اختار كل <div>اللي بعد <section>. مش لازم يكونوا لازقين في بعض. لازم يكونوا إخوة (نفس المستوى).
+===================*/
+section+div {
+    color: red;
+}
+/*====================
+🔎 معناه اختار الـ <div>اللي جاي على طول مباشرة بعد <section>. لازم يكونوا إخوة مباشرة.
+✅ هنا: بس الـ <div>Div 1</div>هيبقى أحمر. <div>Div 2</div>مش هيتأثر.*/
+p {
+    text-decoration-line: underline;
+    text-decoration-color: rebeccapurple;
+    text-decoration-style: dashed;
+}
+
+
+button { /*=>هيبدا يحوله لبلوك*/
+    display: block;
+}
+
+h1 {
+    border: solid 10px green;
+}
+h2 {
+    display: inline-block;
+    border: solid 10px green;
+}
+h3 {
+    border: solid red;
+    border-radius: 15px;   
+}
+h4 {
+    border: solid red;
+    border-radius: 15px 10px;   
+}
+
+h5 
+{
+    border: solid red;
+    border-radius: 15px 0px 0px 0px;
+}
+
+#n{
+    border: solid red;
+    border-radius: 50%;   
+}
+#m {
+    display: inline;
+    border: solid red;
+    border-radius: 50%;
+}
+
+#h {
+    border: solid red;
+    border-radius: 15px 10px 30px 5px;
+   /* مع عقارب الساعه  */
+ }
+
+ p {
+     border-bottom: solid 10px green;   }
+     /*padding: top right bottom left;*/
+   
+#k { /*حجم البلوك*/
+    width: 250px;
+    height: 250px;       
+}
+#d {
+    width: 200px;
+    margin: auto;
+    border: 1px solid black;
+    opacity: 0.5;
+}
+img {
+    width: 100%;
+    max-width: 400px;
+    min-width: 200px;
+    max-height: 50px;
+}
+
+.hide {
+    display: none;
+}
+
+#ele {
+    display: none;
+}
+
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: pink;
+    position: relative;
+    top: 10px;
+    left: 20px;
+    
+}
+
+.box1 {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    position: relative;
+    z-index: 1;
+}
+
+.box2 {
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    position: relative;
+    top: -100px;
+    left: 50px;
+    z-index: 5;
+    /*z-index: -1;*/
+}
+#img1 {
+    filter: grayscale(100%);
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: pink;
+    border: 5px solid red;
+    outline: 5px solid blue;
+    outline-offset: 10px;
+}
+
+
+/*================================================================================================================*/
+.grand {
+    background-color: brown;
+    height: 200px;
+    width: 200px;
+    position: relative;
+    /* مهم علشان نحدد المرجعية */
+}
+
+.parent {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    position: relative;
+}
+
+.child {
+    background-color: blue;
+    height: 25px;
+    width: 25px;
+    position: absolute;
+    top: 5px;
+    right: 6px;
+}
+
+#toTopBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.parent1 {
+    position: relative;
+    z-index: 2;
+}
+
+.child1 {
+    position: absolute;
+    z-index: 9999;
+}
+
+.outside {
+    position: absolute;
+    z-index: 3;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border: 2px solid #ccc;
+  }
+  
+  .left-box {
+    float: left;
+    width: 40%;
+    height: 150px;
+    background-color: #ff9999;
+    text-align: center;
+    line-height: 150px;
+  }
+  
+  .right-box {
+    float: right;
+    width: 40%;
+    height: 150px;
+    background-color: #9999ff;
+    text-align: center;
+    line-height: 150px;
+  }
+
+
+
+/*
+
+  .container {
+      width: 90%;
+      margin: 20px auto;
+      background-color: #f5f5f5;
+      padding: 10px;
+      border: 2px solid #ccc;
+  }
+
+  .left-box {
+      float: left;
+      width: 40%;
+      height: 150px;
+      background-color: #ff9999;
+      text-align: center;
+      line-height: 150px;
+  }
+
+  .right-box {
+      float: right;
+      width: 40%;
+      height: 150px;
+      background-color: #9999ff;
+      text-align: center;
+      line-height: 150px;
+  }
+*/
+
+
+
+/* ندي للصندوق الكبير لون و حجم */
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border: 2px solid #ccc;
+}
+
+/* الصندوق الشمال */
+.left-box {
+    float: left;
+    width: 40%;
+    height: 150px;
+    background-color: #ff9999;
+    text-align: center;
+    line-height: 150px;
+    font-size: 20px;
+}
+
+/* الصندوق اليمين */
+.right-box {
+    float: right;
+    width: 40%;
+    height: 150px;
+    background-color: #9999ff;
+    text-align: center;
+    line-height: 150px;
+    font-size: 20px;
+}
+
+/* clearfix */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+
+
+
+a:hover {
+    color: black;
+    background: orange;   }
+
+        input:focus {
+            background-color: yellow;
+            border: 2px solid orange;
+            outline: none;
+            /* عشان نشيل الخط الأزرق الافتراضي */
+        }

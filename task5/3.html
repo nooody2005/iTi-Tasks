@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+
+  <style>
+    .btn {
+        background-color: #ff6b35;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    .btn:hover {
+        background-color: #ff884d;
+    }
+  </style>
+</head>
+<body>
+    <button onclick="ask()" class="btn">display</button>
+    <script>
+        function n(expr) 
+        {
+            return eval(expr);
+        }
+
+        function ask() 
+        {
+            var var1 = prompt("Enter a math expression:");
+            var result = n(var1);
+            alert("You entered: " + var1 + ", and the result is: " + result);
+            document.write("<h1>Result: " + result + "</h1>");
+        }
+    </script>
+</body>
+</html>

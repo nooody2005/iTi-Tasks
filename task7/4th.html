@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <script>
+        //4-	Show prompt that ask user to enter the date of today and tell user to enter the date in the following format (DD – MM – YYYY) ex. 22–01–1999, and then create function that take user input as a parameter and ensure that the string is entered in this format (that user entered string is 10 characters and contains (-) after the second character and after fifth character).
+
+        
+
+        // function check(str1)
+        // {
+        //     do 
+        //     {
+        //         var newStr=str1.split("-");
+
+        //         if (newStr.length==10)
+        //         {
+        //             for (var i=2;i<newStr.length;)
+        //             {
+        //                 if(newStr[i]=="-")
+        //                 {
+        //                     i+=3;
+        //                     if (newStr[i]=="-")
+        //                     {
+        //                         document.write("the date of today : "+date+ ".");
+        //                     }
+        //                     else continue;
+        //                 }
+        //                 else continue;
+        //             }
+                    
+        //         }
+        //         else continue;
+        //     }while (newStr.length!==10 || newStr=="")
+            
+           
+
+        // }
+        
+    var date = prompt(" enter the date in the following format (DD - MM - YYYY) ex : ");
+    var num = 0;
+
+    function check(str1)
+    {
+        do 
+        {
+            if(num !== 0) 
+                str1 = prompt(" enter the date in the following format (DD - MM - YYYY) ex again: ");
+
+            if (str1.length == 10)
+            {
+                var i = 2;
+                if(str1[i] == "-")
+                {
+                    i += 3;
+                    if (str1[i] == "-")
+                    {
+                        document.write("the date of today : " + str1 + ".");
+                        break;
+                    }
+                }
+            }
+            num++;
+        } while (str1.length !== 10 || str1 == "")
+    }
+
+    check(date);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <script>
+        //3-	Create an array that contains some tips about JavaScript (Array of 10 strings, each string is tip about JS), and show random tip for the user each time he opens the page.
+
+        var tips =[
+            "JavaScript is case sensitive",
+            "before writing check if you declare variables",
+            "you can use console.log to print in console",
+            "you can use loops to simplify repeated things",
+            "you can use arrays to hold different data types",
+            "JavaScript is case sensitive",
+            "before writing check if you declare variables",
+            "you can use console.log to print in console",
+            "you can use loops to simplify repeated things",
+            "you can use arrays to hold different data types",
+        ]
+
+        var num=Math.floor(Math.random()*tips.length);
+        var tip=tips[num];
+        document.write("<h1>JS Tip for you:</h1>" + tip);
+
+    </script>
+</body>
+</html>

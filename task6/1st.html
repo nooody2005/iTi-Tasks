@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      background-color: #fef6e4;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    h1 {
+      color: #ff6b35;
+      font-size: 36px;
+    }
+    p {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+
+</head>
+<body>
+    <script>
+        /*1-	On contact page prompt user to enter his name and let the user enter
+        his birth year, and then calculate his age. For each prompt if user input
+        valid show him next prompt, write all user input on the page in that
+        format:
+        Name: ahmed
+        Birth year: 2003
+        Age: 21
+*/
+
+        alert("welcome to my site");
+        
+        var _name;
+        do {
+            
+           _name = prompt("enter your name :");
+           
+        } while (_name == null || _name.trim() == "");
+
+    
+        var _year;
+      
+        do {
+            
+
+            _year = prompt("enter your birth year :");
+        } while (isNaN(parseInt(_year)) || _year==null);
+    
+        var _age = 2025 - parseInt(_year);
+    
+        var student = {
+            Name: _name,
+            Year: _year,
+            Age: _age
+        };
+    
+        document.write("Name : " + student.Name + "<br>");
+        document.write("<h1><br></h1>");
+        document.write("Year : " + student.Year + "<br>");
+        document.write("<h1><br></h1>");
+        document.write("Age : " + student.Age);
+    </script>
+    
+    
+    
+</body>
+</html>

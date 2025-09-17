@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> </title>
+  </head>
+  <body>
+    <form>
+      <table border="1" align="center" cellpadding="5" cellspacing="0" >
+
+        <tr>
+          <td>First Name</td>
+          <td><input type="text" name="firstname"></td>
+        </tr>
+
+        <tr>
+          <td>Last Name</td>
+          <td><input type="text" name="lastname"></td>
+        </tr>
+
+        <tr>
+          <td>Password</td>
+          <td><input type="password" name="password"></td>
+        </tr>
+
+<!--  ================================================================== -->
+
+        <tr rowspan = "2">
+          <td >Gender</td>
+
+          <td>
+            <input type="radio" name="gender" value="male"> Male
+            <br>
+            <input type="radio" name="gender" value="female"> Female
+          </td>
+    
+        </tr>
+      <!--  ================================================================== -->  
+        <tr>
+          <td>Birthday:</td>
+
+          <td>
+            <select name="month">
+              <option>Select month</option>
+              <option>January</option>
+              <option>February</option>
+              <option>March</option>
+              <option>April</option>
+              <option>May</option>
+              <option>June</option>
+              <option>July</option>
+              <option>August</option>
+              <option>September</option>
+              <option>October</option>
+              <option>November</option>
+              <option>December</option>
+            </select>
+
+            <input type="text" name="day" size="2" placeholder="dd">
+
+            <input type="text" name="year" size="4" placeholder="yyyy">
+
+          </td>
+        </tr>
+        
+         <!--  ================================================================== -->
+
+        <tr>
+          <td colspan="2" align="center">   <b><u>Interests</u></b>   </td>
+        </tr>
+
+
+        <tr>
+          <td>
+            <input type="checkbox" name="interest1" value="sports"> sports<br>
+            <input type="checkbox" name="interest2" value="books"> books<br>
+            <input type="checkbox" name="interest3" value="fashion"> fashion
+          </td>
+
+          <td>
+            <input type="checkbox" name="interest4" value="music"> music<br>
+            <input type="checkbox" name="interest5" value="computer"> computer Stuff<br>
+            <input type="checkbox" name="interest6" value="movies"> movies
+          </td>
+
+        </tr>
+
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Submit">
+          </td>
+        </tr>
+
+
+      </table>
+    </form>
+  </body>
+</html>
